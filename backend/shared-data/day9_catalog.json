@@ -1,0 +1,197 @@
+{
+  "products": [
+    {
+      "id": "phone-001",
+      "name": "Samsung Galaxy S23",
+      "description": "6.1-inch display, 128GB storage, 5G enabled",
+      "price": 74999,
+      "currency": "INR",
+      "category": "smartphones",
+      "attributes": {
+        "color": "black",
+        "storage": "128GB",
+        "brand": "Samsung"
+      }
+    },
+    {
+      "id": "phone-002",
+      "name": "iPhone 14",
+      "description": "6.1-inch Super Retina XDR display, 128GB",
+      "price": 79900,
+      "currency": "INR",
+      "category": "smartphones",
+      "attributes": {
+        "color": "blue",
+        "storage": "128GB",
+        "brand": "Apple"
+      }
+    },
+    {
+      "id": "phone-003",
+      "name": "OnePlus 11",
+      "description": "6.7-inch AMOLED, 256GB, Snapdragon 8 Gen 2",
+      "price": 56999,
+      "currency": "INR",
+      "category": "smartphones",
+      "attributes": {
+        "color": "green",
+        "storage": "256GB",
+        "brand": "OnePlus"
+      }
+    },
+    {
+      "id": "laptop-001",
+      "name": "Dell Inspiron 15",
+      "description": "Intel i5, 8GB RAM, 512GB SSD, Windows 11",
+      "price": 54990,
+      "currency": "INR",
+      "category": "laptops",
+      "attributes": {
+        "color": "silver",
+        "ram": "8GB",
+        "brand": "Dell"
+      }
+    },
+    {
+      "id": "laptop-002",
+      "name": "HP Pavilion Gaming",
+      "description": "AMD Ryzen 5, 16GB RAM, RTX 3050, 512GB SSD",
+      "price": 72990,
+      "currency": "INR",
+      "category": "laptops",
+      "attributes": {
+        "color": "black",
+        "ram": "16GB",
+        "brand": "HP"
+      }
+    },
+    {
+      "id": "laptop-003",
+      "name": "MacBook Air M2",
+      "description": "13-inch, 8GB RAM, 256GB SSD, macOS",
+      "price": 114900,
+      "currency": "INR",
+      "category": "laptops",
+      "attributes": {
+        "color": "silver",
+        "ram": "8GB",
+        "brand": "Apple"
+      }
+    },
+    {
+      "id": "headphone-001",
+      "name": "Sony WH-1000XM5",
+      "description": "Wireless noise-cancelling headphones",
+      "price": 29990,
+      "currency": "INR",
+      "category": "headphones",
+      "attributes": {
+        "color": "black",
+        "type": "over-ear",
+        "brand": "Sony"
+      }
+    },
+    {
+      "id": "headphone-002",
+      "name": "JBL Tune 510BT",
+      "description": "Wireless on-ear headphones, 40hr battery",
+      "price": 2999,
+      "currency": "INR",
+      "category": "headphones",
+      "attributes": {
+        "color": "blue",
+        "type": "on-ear",
+        "brand": "JBL"
+      }
+    },
+    {
+      "id": "watch-001",
+      "name": "Apple Watch Series 9",
+      "description": "GPS, 41mm, Fitness tracking",
+      "price": 41900,
+      "currency": "INR",
+      "category": "smartwatches",
+      "attributes": {
+        "color": "black",
+        "size": "41mm",
+        "brand": "Apple"
+      }
+    },
+    {
+      "id": "watch-002",
+      "name": "Samsung Galaxy Watch 6",
+      "description": "44mm, Health monitoring, GPS",
+      "price": 30999,
+      "currency": "INR",
+      "category": "smartwatches",
+      "attributes": {
+        "color": "silver",
+        "size": "44mm",
+        "brand": "Samsung"
+      }
+    },
+    {
+      "id": "tablet-001",
+      "name": "iPad 10th Gen",
+      "description": "10.9-inch, 64GB, WiFi",
+      "price": 44900,
+      "currency": "INR",
+      "category": "tablets",
+      "attributes": {
+        "color": "blue",
+        "storage": "64GB",
+        "brand": "Apple"
+      }
+    },
+    {
+      "id": "tablet-002",
+      "name": "Samsung Galaxy Tab S9",
+      "description": "11-inch, 128GB, WiFi + 5G",
+      "price": 76999,
+      "currency": "INR",
+      "category": "tablets",
+      "attributes": {
+        "color": "gray",
+        "storage": "128GB",
+        "brand": "Samsung"
+      }
+    },
+    {
+      "id": "tshirt-001",
+      "name": "Cotton T-Shirt",
+      "description": "Comfortable cotton t-shirt",
+      "price": 499,
+      "currency": "INR",
+      "category": "clothing",
+      "attributes": {
+        "color": "white",
+        "sizes": ["M", "L", "XL"]
+      }
+    },
+    {
+      "id": "hoodie-001",
+      "name": "Pullover Hoodie",
+      "description": "Warm pullover hoodie",
+      "price": 1299,
+      "currency": "INR",
+      "category": "clothing",
+      "attributes": {
+        "color": "black",
+        "sizes": ["M", "L", "XL"]
+      }
+    },
+    {
+      "id": "shoe-001",
+      "name": "Nike Air Max",
+      "description": "Running shoes with air cushioning",
+      "price": 8995,
+      "currency": "INR",
+      "category": "shoes",
+      "attributes": {
+        "color": "white",
+        "sizes": ["8", "9", "10"],
+        "brand": "Nike"
+      }
+    }
+  ]
+}

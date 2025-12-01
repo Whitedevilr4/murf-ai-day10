@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ORD-1",
+    "items": [
+      {
+        "product_id": "phone-002",
+        "name": "iPhone 14",
+        "quantity": 1,
+        "unit_price": 79900.0,
+        "total": 79900.0
+      }
+    ],
+    "total": 79900.0,
+    "currency": "INR",
+    "created_at": "2024-11-29 18:47:28",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "After one, sector one, Kolkata seven zero zero one",
+    "payment_method": "COD"
+  },
+  {
+    "id": "ORD-2",
+    "items": [
+      {
+        "product_id": "phone-002",
+        "name": "iPhone 14",
+        "quantity": 1,
+        "unit_price": 79900.0,
+        "total": 79900.0
+      }
+    ],
+    "total": 79900.0,
+    "currency": "INR",
+    "created_at": "2024-11-29 19:01:59",
+    "status": "confirmed",
+    "customer_name": "That's deep",
+    "delivery_address": "Kolkata sector five seven zero zero one",
+    "payment_method": "COD"
+  },
+  {
+    "id": "ORD-3",
+    "items": [
+      {
+        "product_id": "headphone-002",
+        "name": "JBL Tune 510BT",
+        "quantity": 1,
+        "unit_price": 2999.0,
+        "total": 2999.0
+      }
+    ],
+    "total": 2999.0,
+    "currency": "INR",
+    "created_at": "2024-11-29 19:14:49",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "Kolkata sector two five zero one, and PIN code seven nine zero zero two.",
+    "payment_method": "COD"
+  },
+  {
+    "id": "ORD-4",
+    "items": [
+      {
+        "product_id": "headphone-002",
+        "name": "JBL Tune 510BT",
+        "quantity": 1,
+        "unit_price": 2999.0,
+        "total": 2999.0
+      }
+    ],
+    "total": 2999.0,
+    "currency": "INR",
+    "created_at": "2024-11-29 22:23:27",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "A b c colony, c d colony, one two three four five six four eight nine",
+    "payment_method": "UPI"
+  },
+  {
+    "id": "ORD-5",
+    "items": [
+      {
+        "product_id": "laptop-003",
+        "name": "MacBook Air M2",
+        "quantity": 1,
+        "unit_price": 114900.0,
+        "total": 114900.0
+      },
+      {
+        "product_id": "watch-002",
+        "name": "Samsung Galaxy Watch 6",
+        "quantity": 1,
+        "unit_price": 30999.0,
+        "total": 30999.0
+      }
+    ],
+    "total": 145899.0,
+    "currency": "INR",
+    "created_at": "2024-11-30 04:03:01",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "Rajdeep Ghosh two three four one Colony, and sector two one two three four five six seven and nine",
+    "payment_method": "UPI"
+  },
+  {
+    "id": "ORD-6",
+    "items": [
+      {
+        "product_id": "laptop-003",
+        "name": "MacBook Air M2",
+        "quantity": 1,
+        "unit_price": 114900.0,
+        "total": 114900.0
+      },
+      {
+        "product_id": "watch-001",
+        "name": "Apple Watch Series 9",
+        "quantity": 1,
+        "unit_price": 41900.0,
+        "total": 41900.0
+      }
+    ],
+    "total": 156800.0,
+    "currency": "INR",
+    "created_at": "2025-11-30 04:13:48",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "123 Sector 5, 231 Sector 2, 72349",
+    "payment_method": "UPI"
+  },
+  {
+    "id": "ORD-7",
+    "items": [
+      {
+        "product_id": "laptop-003",
+        "name": "MacBook Air M2",
+        "quantity": 1,
+        "unit_price": 114900.0,
+        "total": 114900.0
+      },
+      {
+        "product_id": "watch-002",
+        "name": "Samsung Galaxy Watch 6",
+        "quantity": 1,
+        "unit_price": 30999.0,
+        "total": 30999.0
+      }
+    ],
+    "total": 145899.0,
+    "currency": "INR",
+    "created_at": "2025-11-30 04:20:54",
+    "status": "confirmed",
+    "customer_name": "Rajdeep",
+    "delivery_address": "sector five, Kolkata seven zero zero one",
+    "payment_method": "UPI"
+  },
+  {
+    "id": "ORD-8",
+    "items": [
+      {
+        "product_id": "laptop-003",
+        "name": "MacBook Air M2",
+        "quantity": 1,
+        "unit_price": 114900.0,
+        "total": 114900.0
+      },
+      {
+        "product_id": "watch-002",
+        "name": "Samsung Galaxy Watch 6",
+        "quantity": 1,
+        "unit_price": 30999.0,
+        "total": 30999.0
+      }
+    ],
+    "total": 145899.0,
+    "currency": "INR",
+    "created_at": "2025-11-30 04:29:31",
+    "status": "confirmed",
+    "customer_name": "Rajdi",
+    "delivery_address": "Kolkata sector five seven zero zero one",
+    "payment_method": "UPI"
+  }
+]
